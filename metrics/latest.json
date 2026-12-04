@@ -5,7 +5,7 @@
     "url": "https://github.com/DiwasKhatri07/AksharAi-GenZ-Keyboards",
     "description": "Open-source Nepali, Nepinglish and English Gen-Z Android keyboard with optional AI writing tools. Made in Nepal.",
     "default_branch": "main",
-    "stars": 4,
+    "stars": 5,
     "forks": 0,
     "open_items_including_pull_requests": 0,
     "watchers": 0,
@@ -35,11 +35,11 @@
   "latest_release": {
     "tag": "v0.013",
     "published_at": "2026-09-28T03:19:36Z",
-    "asset_downloads": 26,
+    "asset_downloads": 27,
     "assets": [
       {
         "name": "AksharAI-GenZ-Keyboards-v0.013-debug.apk",
-        "downloads": 14
+        "downloads": 15
       },
       {
         "name": "AksharAI-GenZ-Keyboards-v0.013-release.apk",
@@ -57,5 +57,5 @@
     "GitHub traffic is optional and requires a TRAFFIC_API_TOKEN secret with Administration: read permission.",
     "GitHub API traffic graphs cover a rolling 14-day window and may be delayed."
   ],
-  "last_updated_utc": "2026-12-04T02:57:27+00:00"
+  "last_updated_utc": "2026-12-04T13:45:09+00:00"
 }
