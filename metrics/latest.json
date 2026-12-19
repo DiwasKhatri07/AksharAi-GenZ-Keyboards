@@ -35,15 +35,15 @@
   "latest_release": {
     "tag": "v0.013",
     "published_at": "2026-09-28T03:19:36Z",
-    "asset_downloads": 46,
+    "asset_downloads": 48,
     "assets": [
       {
         "name": "AksharAI-GenZ-Keyboards-v0.013-debug.apk",
-        "downloads": 22
+        "downloads": 23
       },
       {
         "name": "AksharAI-GenZ-Keyboards-v0.013-release.apk",
-        "downloads": 22
+        "downloads": 23
       },
       {
         "name": "SHA256SUMS.txt",
@@ -57,5 +57,5 @@
     "GitHub traffic is optional and requires a TRAFFIC_API_TOKEN secret with Administration: read permission.",
     "GitHub API traffic graphs cover a rolling 14-day window and may be delayed."
   ],
-  "last_updated_utc": "2026-12-18T15:16:29+00:00"
+  "last_updated_utc": "2026-12-19T07:45:52+00:00"
 }
